@@ -1,6 +1,12 @@
 # Finance & business analytics
 
-**32 projects · 2 equity notes**\n\n[Browse 15 new studies](Research-index.md) · [Asian Paints equity report](research/asian-paints/Asian-Paints.pdf)\n\n**Original collection · 10 areas**
+[Interactive portfolio](https://jeeshan-finance.regalbiscuit32.chatgpt.site) · [Research index](https://github.com/mdjees/Financial-Models/blob/main/Research-index.md)
+
+**32 projects · 2 equity notes**
+
+[Browse 15 new studies](Research-index.md) · [Asian Paints equity report](research/asian-paints/Asian-Paints.pdf)
+
+**Original collection · 10 areas**
 
 Start with the [Backblaze operating plan](fp-and-a/backblaze/) to trace a budget variance, the [retail close](business-operations/retail-close/) to investigate a posting discrepancy, or the [bond portfolio](fixed-income/portfolio-risk/) to compare capital allocation with interest rate exposure.
 
