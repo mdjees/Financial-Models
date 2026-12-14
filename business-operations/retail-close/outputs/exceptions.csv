@@ -1,0 +1,8 @@
+ref,billing_n,crm_n,erp_n,billed_pence,booked_pence,posted_pence,crm_minus_billing_pence,erp_minus_billing_pence,issues
+SIM-003,1,0,1,1411,,1411,-1411,0,Missing CRM
+SIM-002,1,1,2,1274,1274,2548,0,1274,Duplicate reference
+SIM-001,1,1,0,1137,1137,,0,-1137,Missing ERP
+SIM-004,1,1,1,1548,1548,1798,0,250,Amount mismatch
+SIM-005,1,1,1,1685,1685,1685,0,0,Timing difference
+SIM-006,1,1,1,1822,1822,1822,0,0,Missing customer ID
+SIM-007,1,1,1,1959,1959,1959,0,0,Missing customer ID

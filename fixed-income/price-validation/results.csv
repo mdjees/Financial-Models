@@ -1,0 +1,4 @@
+Bond,Independent price,Dealer mark,Gap per 100,Age days,Decision
+Govt A,98.67576224463832,98.62,-0.05576224463831636,0,Pass
+Corporate B,98.05517436832412,102.0,3.944825631675883,0,Review price
+Govt C,101.20357145532796,101.0,-0.2035714553279604,6,Review date

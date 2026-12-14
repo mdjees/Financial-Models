@@ -1,26 +1,30 @@
-# Financial Models & Valuation
+# Finance & business analytics
 
-A portfolio area for financial statement analysis, valuation, and investment research, with an emphasis on transparent assumptions, auditable calculations, and clear communication of model limitations.
+**17 projects · 1 earnings note · 10 areas**
 
-## Featured work
+Start with the [Backblaze operating plan](fp-and-a/backblaze/) to trace a budget variance, the [retail close](business-operations/retail-close/) to investigate a posting discrepancy, or the [bond portfolio](fixed-income/portfolio-risk/) to compare capital allocation with interest rate exposure.
 
-### Trent Limited — DCF valuation (review in progress)
-A five-year FCFF-style valuation exercise covering operating projections, WACC, terminal value, enterprise/equity value, and sensitivity analysis.
+| Area | What to explore |
+|:---|:---|
+| [FP&A](fp-and-a/) | Revenue, margin and budget variance |
+| [Equity Research](equity-research/) | Backblaze earnings and Trent DCF review |
+| [Financial Analysis](financial-analysis/) | Receivables, collections and vendor balances |
+| [Finance Research](finance-research/) | Fund benchmarks and European housing prices |
+| [Finance & Valuation](finance/) | Buyout returns and credit risk |
+| [Business Operations](business-operations/) | Three-way matching, payments and data quality |
+| [Business Analysis](business-analysis/) | India EV share, surveys and customer analytics |
+| [Fund Operations](fund-operations/) | Subscriptions, redemptions and settlement breaks |
+| [Fixed Income](fixed-income/) | Bond valuation, DV01 and dealer marks |
+| [Derivatives](derivatives/) | Strategy payoffs, pricing and Greeks |
 
-**Publication status: not yet presented as a validated investment valuation.** The accompanying review documents material items to reconcile before the workbook is relied on or described as a final model. The source workbook itself is not currently stored in this repository.
+## Reproduce the analysis
 
-See [Trent DCF model review](Trent-DCF-Model-Review.md).
+Download the repository and keep each project folder intact. Open the project README first. Python workflows use the standard library. Run scripts inside their own directories on a working copy because they regenerate output files. For Power BI, keep the report and semantic model beside the PBIP file.
 
-## Model quality standards
-Every model published here should include:
-- A clear valuation date, reporting currency, units, and forecast period.
-- Historical financial statements with source references.
-- Assumptions separated from formulas.
-- Revenue, margin, tax, capital expenditure, depreciation, and working-capital schedules.
-- FCFF/FCFE definitions consistent with the discount rate.
-- WACC build-up and terminal-value assumptions with sensitivity analysis.
-- Enterprise-to-equity bridge, diluted share count, and per-share value.
-- Balance-sheet and cash-flow checks, plus a concise limitations section.
+Backblaze and the India EV study use published figures. Other new models use illustrative inputs. The retail demo generates fictional records locally. Related projects in other repositories document their own sources.
 
-## Disclaimer
-Projects are educational and analytical work, not investment advice. Historical model outputs are not current market prices or recommendations. Verify all inputs and source dates before use.
+## Valuation review
+
+[Trent Limited model audit](Trent-DCF-Model-Review.md) covers FCFF, WACC and terminal value. The workbook has unresolved issues and is not included here. The review remains open.
+
+These case studies are educational. Historical results and model scenarios are not investment recommendations.

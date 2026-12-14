@@ -1,0 +1,87 @@
+{
+  "compatibilityLevel": 1550,
+  "model": {
+    "culture": "en-US",
+    "tables": [
+      {
+        "name": "Review",
+        "columns": [
+          {
+            "name": "Customer",
+            "dataType": "string",
+            "sourceColumn": "Customer",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Invoice",
+            "dataType": "string",
+            "sourceColumn": "Invoice",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Due date",
+            "dataType": "string",
+            "sourceColumn": "Due date",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Gross INR",
+            "dataType": "double",
+            "sourceColumn": "Gross INR",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Applied INR",
+            "dataType": "double",
+            "sourceColumn": "Applied INR",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Days overdue",
+            "dataType": "double",
+            "sourceColumn": "Days overdue",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Open INR",
+            "dataType": "double",
+            "sourceColumn": "Open INR",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Bucket",
+            "dataType": "string",
+            "sourceColumn": "Bucket",
+            "summarizeBy": "none"
+          }
+        ],
+        "measures": [
+          {
+            "name": "Open amount",
+            "expression": "SUM(Review[Open INR])",
+            "formatString": "#,0.00"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Review",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "#table(type table [#\"Customer\" = text, #\"Invoice\" = text, #\"Due date\" = text, #\"Gross INR\" = number, #\"Applied INR\" = number, #\"Days overdue\" = number, #\"Open INR\" = number, #\"Bucket\" = text], {",
+                "{\"Cedar\", \"001\", \"2025-03-01\", 15000, 5000, 60, 10000, \"31\u201360\"},",
+                "{\"Cedar\", \"002\", \"2025-04-30\", 5000, 0, 0, 5000, \"Current\"},",
+                "{\"Mango\", \"003\", \"2025-04-10\", 18000, 3000, 20, 15000, \"1\u201330\"},",
+                "{\"Fern\", \"004\", \"2025-01-15\", 12000, 2000, 105, 10000, \"91+\"},",
+                "{\"Palm\", \"005\", \"2025-05-05\", 8000, 0, 0, 8000, \"Current\"},",
+                "{\"Palm\", \"006\", \"2025-02-01\", 3000, 3000, 88, 0, \"Closed\"}",
+                "})"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

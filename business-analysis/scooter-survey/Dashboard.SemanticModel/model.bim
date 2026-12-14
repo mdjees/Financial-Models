@@ -1,0 +1,81 @@
+{
+  "compatibilityLevel": 1550,
+  "model": {
+    "culture": "en-US",
+    "tables": [
+      {
+        "name": "Review",
+        "columns": [
+          {
+            "name": "Segment",
+            "dataType": "string",
+            "sourceColumn": "Segment",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Concern",
+            "dataType": "string",
+            "sourceColumn": "Concern",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Respondents",
+            "dataType": "double",
+            "sourceColumn": "Respondents",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Valid intent",
+            "dataType": "double",
+            "sourceColumn": "Valid intent",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "High intent",
+            "dataType": "double",
+            "sourceColumn": "High intent",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Missing intent",
+            "dataType": "double",
+            "sourceColumn": "Missing intent",
+            "summarizeBy": "none"
+          }
+        ],
+        "measures": [
+          {
+            "name": "High intent percent",
+            "expression": "100 * DIVIDE(SUM(Review[High intent]), SUM(Review[Valid intent]))",
+            "formatString": "#,0.00"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Review",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "#table(type table [#\"Segment\" = text, #\"Concern\" = text, #\"Respondents\" = number, #\"Valid intent\" = number, #\"High intent\" = number, #\"Missing intent\" = number], {",
+                "{\"Salaried\", \"Charging access\", 7.0, 7.0, 2.0, 0.0},",
+                "{\"Salaried\", \"Price\", 6.0, 5.0, 2.0, 1.0},",
+                "{\"Salaried\", \"Range\", 6.0, 6.0, 3.0, 0.0},",
+                "{\"Salaried\", \"Service\", 9.0, 8.0, 3.0, 1.0},",
+                "{\"Self-employed\", \"Charging access\", 3.0, 3.0, 1.0, 0.0},",
+                "{\"Self-employed\", \"Price\", 11.0, 10.0, 6.0, 1.0},",
+                "{\"Self-employed\", \"Range\", 12.0, 12.0, 4.0, 0.0},",
+                "{\"Self-employed\", \"Service\", 3.0, 3.0, 0.0, 0.0},",
+                "{\"Student\", \"Charging access\", 8.0, 8.0, 2.0, 0.0},",
+                "{\"Student\", \"Price\", 5.0, 4.0, 2.0, 1.0},",
+                "{\"Student\", \"Range\", 6.0, 6.0, 1.0, 0.0},",
+                "{\"Student\", \"Service\", 4.0, 4.0, 1.0, 0.0}",
+                "})"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

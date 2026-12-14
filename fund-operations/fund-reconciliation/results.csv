@@ -1,0 +1,6 @@
+ref,expected_cash,cash,expected_units,units,status
+T01,10000.0,10000.0,500.0,500.0,Matched
+T02,-3000.0,-3000.0,-120.0,-119.0,Unit break
+T03,4500.0,4490.0,150.0,150.0,Cash break
+T04,2000.0,,100.0,,Unconfirmed
+T05,,500.0,,25.0,Unbooked confirmation

@@ -1,0 +1,16 @@
+Strategy,Type,Strike,Premium,Quantity
+Long call,C,100,6,1
+Long put,P,100,5,1
+Long straddle,C,100,6,1
+Long straddle,P,100,5,1
+Bull call spread,C,90,12,1
+Bull call spread,C,110,3,-1
+Bear put spread,P,110,12,1
+Bear put spread,P,90,3,-1
+Call butterfly,C,90,12,1
+Call butterfly,C,100,6,-2
+Call butterfly,C,110,3,1
+Iron condor,P,85,1,1
+Iron condor,P,95,3,-1
+Iron condor,C,105,3,-1
+Iron condor,C,115,1,1

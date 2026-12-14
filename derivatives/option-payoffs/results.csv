@@ -1,0 +1,568 @@
+Strategy,Expiry spot,Payoff,Net premium paid,Profit per unit
+Long call,60,0,6.0,-6.0
+Long call,61,0,6.0,-6.0
+Long call,62,0,6.0,-6.0
+Long call,63,0,6.0,-6.0
+Long call,64,0,6.0,-6.0
+Long call,65,0,6.0,-6.0
+Long call,66,0,6.0,-6.0
+Long call,67,0,6.0,-6.0
+Long call,68,0,6.0,-6.0
+Long call,69,0,6.0,-6.0
+Long call,70,0,6.0,-6.0
+Long call,71,0,6.0,-6.0
+Long call,72,0,6.0,-6.0
+Long call,73,0,6.0,-6.0
+Long call,74,0,6.0,-6.0
+Long call,75,0,6.0,-6.0
+Long call,76,0,6.0,-6.0
+Long call,77,0,6.0,-6.0
+Long call,78,0,6.0,-6.0
+Long call,79,0,6.0,-6.0
+Long call,80,0,6.0,-6.0
+Long call,81,0,6.0,-6.0
+Long call,82,0,6.0,-6.0
+Long call,83,0,6.0,-6.0
+Long call,84,0,6.0,-6.0
+Long call,85,0,6.0,-6.0
+Long call,86,0,6.0,-6.0
+Long call,87,0,6.0,-6.0
+Long call,88,0,6.0,-6.0
+Long call,89,0,6.0,-6.0
+Long call,90,0,6.0,-6.0
+Long call,91,0,6.0,-6.0
+Long call,92,0,6.0,-6.0
+Long call,93,0,6.0,-6.0
+Long call,94,0,6.0,-6.0
+Long call,95,0,6.0,-6.0
+Long call,96,0,6.0,-6.0
+Long call,97,0,6.0,-6.0
+Long call,98,0,6.0,-6.0
+Long call,99,0,6.0,-6.0
+Long call,100,0,6.0,-6.0
+Long call,101,1.0,6.0,-5.0
+Long call,102,2.0,6.0,-4.0
+Long call,103,3.0,6.0,-3.0
+Long call,104,4.0,6.0,-2.0
+Long call,105,5.0,6.0,-1.0
+Long call,106,6.0,6.0,0.0
+Long call,107,7.0,6.0,1.0
+Long call,108,8.0,6.0,2.0
+Long call,109,9.0,6.0,3.0
+Long call,110,10.0,6.0,4.0
+Long call,111,11.0,6.0,5.0
+Long call,112,12.0,6.0,6.0
+Long call,113,13.0,6.0,7.0
+Long call,114,14.0,6.0,8.0
+Long call,115,15.0,6.0,9.0
+Long call,116,16.0,6.0,10.0
+Long call,117,17.0,6.0,11.0
+Long call,118,18.0,6.0,12.0
+Long call,119,19.0,6.0,13.0
+Long call,120,20.0,6.0,14.0
+Long call,121,21.0,6.0,15.0
+Long call,122,22.0,6.0,16.0
+Long call,123,23.0,6.0,17.0
+Long call,124,24.0,6.0,18.0
+Long call,125,25.0,6.0,19.0
+Long call,126,26.0,6.0,20.0
+Long call,127,27.0,6.0,21.0
+Long call,128,28.0,6.0,22.0
+Long call,129,29.0,6.0,23.0
+Long call,130,30.0,6.0,24.0
+Long call,131,31.0,6.0,25.0
+Long call,132,32.0,6.0,26.0
+Long call,133,33.0,6.0,27.0
+Long call,134,34.0,6.0,28.0
+Long call,135,35.0,6.0,29.0
+Long call,136,36.0,6.0,30.0
+Long call,137,37.0,6.0,31.0
+Long call,138,38.0,6.0,32.0
+Long call,139,39.0,6.0,33.0
+Long call,140,40.0,6.0,34.0
+Long put,60,40.0,5.0,35.0
+Long put,61,39.0,5.0,34.0
+Long put,62,38.0,5.0,33.0
+Long put,63,37.0,5.0,32.0
+Long put,64,36.0,5.0,31.0
+Long put,65,35.0,5.0,30.0
+Long put,66,34.0,5.0,29.0
+Long put,67,33.0,5.0,28.0
+Long put,68,32.0,5.0,27.0
+Long put,69,31.0,5.0,26.0
+Long put,70,30.0,5.0,25.0
+Long put,71,29.0,5.0,24.0
+Long put,72,28.0,5.0,23.0
+Long put,73,27.0,5.0,22.0
+Long put,74,26.0,5.0,21.0
+Long put,75,25.0,5.0,20.0
+Long put,76,24.0,5.0,19.0
+Long put,77,23.0,5.0,18.0
+Long put,78,22.0,5.0,17.0
+Long put,79,21.0,5.0,16.0
+Long put,80,20.0,5.0,15.0
+Long put,81,19.0,5.0,14.0
+Long put,82,18.0,5.0,13.0
+Long put,83,17.0,5.0,12.0
+Long put,84,16.0,5.0,11.0
+Long put,85,15.0,5.0,10.0
+Long put,86,14.0,5.0,9.0
+Long put,87,13.0,5.0,8.0
+Long put,88,12.0,5.0,7.0
+Long put,89,11.0,5.0,6.0
+Long put,90,10.0,5.0,5.0
+Long put,91,9.0,5.0,4.0
+Long put,92,8.0,5.0,3.0
+Long put,93,7.0,5.0,2.0
+Long put,94,6.0,5.0,1.0
+Long put,95,5.0,5.0,0.0
+Long put,96,4.0,5.0,-1.0
+Long put,97,3.0,5.0,-2.0
+Long put,98,2.0,5.0,-3.0
+Long put,99,1.0,5.0,-4.0
+Long put,100,0,5.0,-5.0
+Long put,101,0,5.0,-5.0
+Long put,102,0,5.0,-5.0
+Long put,103,0,5.0,-5.0
+Long put,104,0,5.0,-5.0
+Long put,105,0,5.0,-5.0
+Long put,106,0,5.0,-5.0
+Long put,107,0,5.0,-5.0
+Long put,108,0,5.0,-5.0
+Long put,109,0,5.0,-5.0
+Long put,110,0,5.0,-5.0
+Long put,111,0,5.0,-5.0
+Long put,112,0,5.0,-5.0
+Long put,113,0,5.0,-5.0
+Long put,114,0,5.0,-5.0
+Long put,115,0,5.0,-5.0
+Long put,116,0,5.0,-5.0
+Long put,117,0,5.0,-5.0
+Long put,118,0,5.0,-5.0
+Long put,119,0,5.0,-5.0
+Long put,120,0,5.0,-5.0
+Long put,121,0,5.0,-5.0
+Long put,122,0,5.0,-5.0
+Long put,123,0,5.0,-5.0
+Long put,124,0,5.0,-5.0
+Long put,125,0,5.0,-5.0
+Long put,126,0,5.0,-5.0
+Long put,127,0,5.0,-5.0
+Long put,128,0,5.0,-5.0
+Long put,129,0,5.0,-5.0
+Long put,130,0,5.0,-5.0
+Long put,131,0,5.0,-5.0
+Long put,132,0,5.0,-5.0
+Long put,133,0,5.0,-5.0
+Long put,134,0,5.0,-5.0
+Long put,135,0,5.0,-5.0
+Long put,136,0,5.0,-5.0
+Long put,137,0,5.0,-5.0
+Long put,138,0,5.0,-5.0
+Long put,139,0,5.0,-5.0
+Long put,140,0,5.0,-5.0
+Long straddle,60,40.0,11.0,29.0
+Long straddle,61,39.0,11.0,28.0
+Long straddle,62,38.0,11.0,27.0
+Long straddle,63,37.0,11.0,26.0
+Long straddle,64,36.0,11.0,25.0
+Long straddle,65,35.0,11.0,24.0
+Long straddle,66,34.0,11.0,23.0
+Long straddle,67,33.0,11.0,22.0
+Long straddle,68,32.0,11.0,21.0
+Long straddle,69,31.0,11.0,20.0
+Long straddle,70,30.0,11.0,19.0
+Long straddle,71,29.0,11.0,18.0
+Long straddle,72,28.0,11.0,17.0
+Long straddle,73,27.0,11.0,16.0
+Long straddle,74,26.0,11.0,15.0
+Long straddle,75,25.0,11.0,14.0
+Long straddle,76,24.0,11.0,13.0
+Long straddle,77,23.0,11.0,12.0
+Long straddle,78,22.0,11.0,11.0
+Long straddle,79,21.0,11.0,10.0
+Long straddle,80,20.0,11.0,9.0
+Long straddle,81,19.0,11.0,8.0
+Long straddle,82,18.0,11.0,7.0
+Long straddle,83,17.0,11.0,6.0
+Long straddle,84,16.0,11.0,5.0
+Long straddle,85,15.0,11.0,4.0
+Long straddle,86,14.0,11.0,3.0
+Long straddle,87,13.0,11.0,2.0
+Long straddle,88,12.0,11.0,1.0
+Long straddle,89,11.0,11.0,0.0
+Long straddle,90,10.0,11.0,-1.0
+Long straddle,91,9.0,11.0,-2.0
+Long straddle,92,8.0,11.0,-3.0
+Long straddle,93,7.0,11.0,-4.0
+Long straddle,94,6.0,11.0,-5.0
+Long straddle,95,5.0,11.0,-6.0
+Long straddle,96,4.0,11.0,-7.0
+Long straddle,97,3.0,11.0,-8.0
+Long straddle,98,2.0,11.0,-9.0
+Long straddle,99,1.0,11.0,-10.0
+Long straddle,100,0,11.0,-11.0
+Long straddle,101,1.0,11.0,-10.0
+Long straddle,102,2.0,11.0,-9.0
+Long straddle,103,3.0,11.0,-8.0
+Long straddle,104,4.0,11.0,-7.0
+Long straddle,105,5.0,11.0,-6.0
+Long straddle,106,6.0,11.0,-5.0
+Long straddle,107,7.0,11.0,-4.0
+Long straddle,108,8.0,11.0,-3.0
+Long straddle,109,9.0,11.0,-2.0
+Long straddle,110,10.0,11.0,-1.0
+Long straddle,111,11.0,11.0,0.0
+Long straddle,112,12.0,11.0,1.0
+Long straddle,113,13.0,11.0,2.0
+Long straddle,114,14.0,11.0,3.0
+Long straddle,115,15.0,11.0,4.0
+Long straddle,116,16.0,11.0,5.0
+Long straddle,117,17.0,11.0,6.0
+Long straddle,118,18.0,11.0,7.0
+Long straddle,119,19.0,11.0,8.0
+Long straddle,120,20.0,11.0,9.0
+Long straddle,121,21.0,11.0,10.0
+Long straddle,122,22.0,11.0,11.0
+Long straddle,123,23.0,11.0,12.0
+Long straddle,124,24.0,11.0,13.0
+Long straddle,125,25.0,11.0,14.0
+Long straddle,126,26.0,11.0,15.0
+Long straddle,127,27.0,11.0,16.0
+Long straddle,128,28.0,11.0,17.0
+Long straddle,129,29.0,11.0,18.0
+Long straddle,130,30.0,11.0,19.0
+Long straddle,131,31.0,11.0,20.0
+Long straddle,132,32.0,11.0,21.0
+Long straddle,133,33.0,11.0,22.0
+Long straddle,134,34.0,11.0,23.0
+Long straddle,135,35.0,11.0,24.0
+Long straddle,136,36.0,11.0,25.0
+Long straddle,137,37.0,11.0,26.0
+Long straddle,138,38.0,11.0,27.0
+Long straddle,139,39.0,11.0,28.0
+Long straddle,140,40.0,11.0,29.0
+Bull call spread,60,0,9.0,-9.0
+Bull call spread,61,0,9.0,-9.0
+Bull call spread,62,0,9.0,-9.0
+Bull call spread,63,0,9.0,-9.0
+Bull call spread,64,0,9.0,-9.0
+Bull call spread,65,0,9.0,-9.0
+Bull call spread,66,0,9.0,-9.0
+Bull call spread,67,0,9.0,-9.0
+Bull call spread,68,0,9.0,-9.0
+Bull call spread,69,0,9.0,-9.0
+Bull call spread,70,0,9.0,-9.0
+Bull call spread,71,0,9.0,-9.0
+Bull call spread,72,0,9.0,-9.0
+Bull call spread,73,0,9.0,-9.0
+Bull call spread,74,0,9.0,-9.0
+Bull call spread,75,0,9.0,-9.0
+Bull call spread,76,0,9.0,-9.0
+Bull call spread,77,0,9.0,-9.0
+Bull call spread,78,0,9.0,-9.0
+Bull call spread,79,0,9.0,-9.0
+Bull call spread,80,0,9.0,-9.0
+Bull call spread,81,0,9.0,-9.0
+Bull call spread,82,0,9.0,-9.0
+Bull call spread,83,0,9.0,-9.0
+Bull call spread,84,0,9.0,-9.0
+Bull call spread,85,0,9.0,-9.0
+Bull call spread,86,0,9.0,-9.0
+Bull call spread,87,0,9.0,-9.0
+Bull call spread,88,0,9.0,-9.0
+Bull call spread,89,0,9.0,-9.0
+Bull call spread,90,0,9.0,-9.0
+Bull call spread,91,1.0,9.0,-8.0
+Bull call spread,92,2.0,9.0,-7.0
+Bull call spread,93,3.0,9.0,-6.0
+Bull call spread,94,4.0,9.0,-5.0
+Bull call spread,95,5.0,9.0,-4.0
+Bull call spread,96,6.0,9.0,-3.0
+Bull call spread,97,7.0,9.0,-2.0
+Bull call spread,98,8.0,9.0,-1.0
+Bull call spread,99,9.0,9.0,0.0
+Bull call spread,100,10.0,9.0,1.0
+Bull call spread,101,11.0,9.0,2.0
+Bull call spread,102,12.0,9.0,3.0
+Bull call spread,103,13.0,9.0,4.0
+Bull call spread,104,14.0,9.0,5.0
+Bull call spread,105,15.0,9.0,6.0
+Bull call spread,106,16.0,9.0,7.0
+Bull call spread,107,17.0,9.0,8.0
+Bull call spread,108,18.0,9.0,9.0
+Bull call spread,109,19.0,9.0,10.0
+Bull call spread,110,20.0,9.0,11.0
+Bull call spread,111,20.0,9.0,11.0
+Bull call spread,112,20.0,9.0,11.0
+Bull call spread,113,20.0,9.0,11.0
+Bull call spread,114,20.0,9.0,11.0
+Bull call spread,115,20.0,9.0,11.0
+Bull call spread,116,20.0,9.0,11.0
+Bull call spread,117,20.0,9.0,11.0
+Bull call spread,118,20.0,9.0,11.0
+Bull call spread,119,20.0,9.0,11.0
+Bull call spread,120,20.0,9.0,11.0
+Bull call spread,121,20.0,9.0,11.0
+Bull call spread,122,20.0,9.0,11.0
+Bull call spread,123,20.0,9.0,11.0
+Bull call spread,124,20.0,9.0,11.0
+Bull call spread,125,20.0,9.0,11.0
+Bull call spread,126,20.0,9.0,11.0
+Bull call spread,127,20.0,9.0,11.0
+Bull call spread,128,20.0,9.0,11.0
+Bull call spread,129,20.0,9.0,11.0
+Bull call spread,130,20.0,9.0,11.0
+Bull call spread,131,20.0,9.0,11.0
+Bull call spread,132,20.0,9.0,11.0
+Bull call spread,133,20.0,9.0,11.0
+Bull call spread,134,20.0,9.0,11.0
+Bull call spread,135,20.0,9.0,11.0
+Bull call spread,136,20.0,9.0,11.0
+Bull call spread,137,20.0,9.0,11.0
+Bull call spread,138,20.0,9.0,11.0
+Bull call spread,139,20.0,9.0,11.0
+Bull call spread,140,20.0,9.0,11.0
+Bear put spread,60,20.0,9.0,11.0
+Bear put spread,61,20.0,9.0,11.0
+Bear put spread,62,20.0,9.0,11.0
+Bear put spread,63,20.0,9.0,11.0
+Bear put spread,64,20.0,9.0,11.0
+Bear put spread,65,20.0,9.0,11.0
+Bear put spread,66,20.0,9.0,11.0
+Bear put spread,67,20.0,9.0,11.0
+Bear put spread,68,20.0,9.0,11.0
+Bear put spread,69,20.0,9.0,11.0
+Bear put spread,70,20.0,9.0,11.0
+Bear put spread,71,20.0,9.0,11.0
+Bear put spread,72,20.0,9.0,11.0
+Bear put spread,73,20.0,9.0,11.0
+Bear put spread,74,20.0,9.0,11.0
+Bear put spread,75,20.0,9.0,11.0
+Bear put spread,76,20.0,9.0,11.0
+Bear put spread,77,20.0,9.0,11.0
+Bear put spread,78,20.0,9.0,11.0
+Bear put spread,79,20.0,9.0,11.0
+Bear put spread,80,20.0,9.0,11.0
+Bear put spread,81,20.0,9.0,11.0
+Bear put spread,82,20.0,9.0,11.0
+Bear put spread,83,20.0,9.0,11.0
+Bear put spread,84,20.0,9.0,11.0
+Bear put spread,85,20.0,9.0,11.0
+Bear put spread,86,20.0,9.0,11.0
+Bear put spread,87,20.0,9.0,11.0
+Bear put spread,88,20.0,9.0,11.0
+Bear put spread,89,20.0,9.0,11.0
+Bear put spread,90,20.0,9.0,11.0
+Bear put spread,91,19.0,9.0,10.0
+Bear put spread,92,18.0,9.0,9.0
+Bear put spread,93,17.0,9.0,8.0
+Bear put spread,94,16.0,9.0,7.0
+Bear put spread,95,15.0,9.0,6.0
+Bear put spread,96,14.0,9.0,5.0
+Bear put spread,97,13.0,9.0,4.0
+Bear put spread,98,12.0,9.0,3.0
+Bear put spread,99,11.0,9.0,2.0
+Bear put spread,100,10.0,9.0,1.0
+Bear put spread,101,9.0,9.0,0.0
+Bear put spread,102,8.0,9.0,-1.0
+Bear put spread,103,7.0,9.0,-2.0
+Bear put spread,104,6.0,9.0,-3.0
+Bear put spread,105,5.0,9.0,-4.0
+Bear put spread,106,4.0,9.0,-5.0
+Bear put spread,107,3.0,9.0,-6.0
+Bear put spread,108,2.0,9.0,-7.0
+Bear put spread,109,1.0,9.0,-8.0
+Bear put spread,110,0,9.0,-9.0
+Bear put spread,111,0,9.0,-9.0
+Bear put spread,112,0,9.0,-9.0
+Bear put spread,113,0,9.0,-9.0
+Bear put spread,114,0,9.0,-9.0
+Bear put spread,115,0,9.0,-9.0
+Bear put spread,116,0,9.0,-9.0
+Bear put spread,117,0,9.0,-9.0
+Bear put spread,118,0,9.0,-9.0
+Bear put spread,119,0,9.0,-9.0
+Bear put spread,120,0,9.0,-9.0
+Bear put spread,121,0,9.0,-9.0
+Bear put spread,122,0,9.0,-9.0
+Bear put spread,123,0,9.0,-9.0
+Bear put spread,124,0,9.0,-9.0
+Bear put spread,125,0,9.0,-9.0
+Bear put spread,126,0,9.0,-9.0
+Bear put spread,127,0,9.0,-9.0
+Bear put spread,128,0,9.0,-9.0
+Bear put spread,129,0,9.0,-9.0
+Bear put spread,130,0,9.0,-9.0
+Bear put spread,131,0,9.0,-9.0
+Bear put spread,132,0,9.0,-9.0
+Bear put spread,133,0,9.0,-9.0
+Bear put spread,134,0,9.0,-9.0
+Bear put spread,135,0,9.0,-9.0
+Bear put spread,136,0,9.0,-9.0
+Bear put spread,137,0,9.0,-9.0
+Bear put spread,138,0,9.0,-9.0
+Bear put spread,139,0,9.0,-9.0
+Bear put spread,140,0,9.0,-9.0
+Call butterfly,60,0,3.0,-3.0
+Call butterfly,61,0,3.0,-3.0
+Call butterfly,62,0,3.0,-3.0
+Call butterfly,63,0,3.0,-3.0
+Call butterfly,64,0,3.0,-3.0
+Call butterfly,65,0,3.0,-3.0
+Call butterfly,66,0,3.0,-3.0
+Call butterfly,67,0,3.0,-3.0
+Call butterfly,68,0,3.0,-3.0
+Call butterfly,69,0,3.0,-3.0
+Call butterfly,70,0,3.0,-3.0
+Call butterfly,71,0,3.0,-3.0
+Call butterfly,72,0,3.0,-3.0
+Call butterfly,73,0,3.0,-3.0
+Call butterfly,74,0,3.0,-3.0
+Call butterfly,75,0,3.0,-3.0
+Call butterfly,76,0,3.0,-3.0
+Call butterfly,77,0,3.0,-3.0
+Call butterfly,78,0,3.0,-3.0
+Call butterfly,79,0,3.0,-3.0
+Call butterfly,80,0,3.0,-3.0
+Call butterfly,81,0,3.0,-3.0
+Call butterfly,82,0,3.0,-3.0
+Call butterfly,83,0,3.0,-3.0
+Call butterfly,84,0,3.0,-3.0
+Call butterfly,85,0,3.0,-3.0
+Call butterfly,86,0,3.0,-3.0
+Call butterfly,87,0,3.0,-3.0
+Call butterfly,88,0,3.0,-3.0
+Call butterfly,89,0,3.0,-3.0
+Call butterfly,90,0,3.0,-3.0
+Call butterfly,91,1.0,3.0,-2.0
+Call butterfly,92,2.0,3.0,-1.0
+Call butterfly,93,3.0,3.0,0.0
+Call butterfly,94,4.0,3.0,1.0
+Call butterfly,95,5.0,3.0,2.0
+Call butterfly,96,6.0,3.0,3.0
+Call butterfly,97,7.0,3.0,4.0
+Call butterfly,98,8.0,3.0,5.0
+Call butterfly,99,9.0,3.0,6.0
+Call butterfly,100,10.0,3.0,7.0
+Call butterfly,101,9.0,3.0,6.0
+Call butterfly,102,8.0,3.0,5.0
+Call butterfly,103,7.0,3.0,4.0
+Call butterfly,104,6.0,3.0,3.0
+Call butterfly,105,5.0,3.0,2.0
+Call butterfly,106,4.0,3.0,1.0
+Call butterfly,107,3.0,3.0,0.0
+Call butterfly,108,2.0,3.0,-1.0
+Call butterfly,109,1.0,3.0,-2.0
+Call butterfly,110,0.0,3.0,-3.0
+Call butterfly,111,0.0,3.0,-3.0
+Call butterfly,112,0.0,3.0,-3.0
+Call butterfly,113,0.0,3.0,-3.0
+Call butterfly,114,0.0,3.0,-3.0
+Call butterfly,115,0.0,3.0,-3.0
+Call butterfly,116,0.0,3.0,-3.0
+Call butterfly,117,0.0,3.0,-3.0
+Call butterfly,118,0.0,3.0,-3.0
+Call butterfly,119,0.0,3.0,-3.0
+Call butterfly,120,0.0,3.0,-3.0
+Call butterfly,121,0.0,3.0,-3.0
+Call butterfly,122,0.0,3.0,-3.0
+Call butterfly,123,0.0,3.0,-3.0
+Call butterfly,124,0.0,3.0,-3.0
+Call butterfly,125,0.0,3.0,-3.0
+Call butterfly,126,0.0,3.0,-3.0
+Call butterfly,127,0.0,3.0,-3.0
+Call butterfly,128,0.0,3.0,-3.0
+Call butterfly,129,0.0,3.0,-3.0
+Call butterfly,130,0.0,3.0,-3.0
+Call butterfly,131,0.0,3.0,-3.0
+Call butterfly,132,0.0,3.0,-3.0
+Call butterfly,133,0.0,3.0,-3.0
+Call butterfly,134,0.0,3.0,-3.0
+Call butterfly,135,0.0,3.0,-3.0
+Call butterfly,136,0.0,3.0,-3.0
+Call butterfly,137,0.0,3.0,-3.0
+Call butterfly,138,0.0,3.0,-3.0
+Call butterfly,139,0.0,3.0,-3.0
+Call butterfly,140,0.0,3.0,-3.0
+Iron condor,60,-10.0,-4.0,-6.0
+Iron condor,61,-10.0,-4.0,-6.0
+Iron condor,62,-10.0,-4.0,-6.0
+Iron condor,63,-10.0,-4.0,-6.0
+Iron condor,64,-10.0,-4.0,-6.0
+Iron condor,65,-10.0,-4.0,-6.0
+Iron condor,66,-10.0,-4.0,-6.0
+Iron condor,67,-10.0,-4.0,-6.0
+Iron condor,68,-10.0,-4.0,-6.0
+Iron condor,69,-10.0,-4.0,-6.0
+Iron condor,70,-10.0,-4.0,-6.0
+Iron condor,71,-10.0,-4.0,-6.0
+Iron condor,72,-10.0,-4.0,-6.0
+Iron condor,73,-10.0,-4.0,-6.0
+Iron condor,74,-10.0,-4.0,-6.0
+Iron condor,75,-10.0,-4.0,-6.0
+Iron condor,76,-10.0,-4.0,-6.0
+Iron condor,77,-10.0,-4.0,-6.0
+Iron condor,78,-10.0,-4.0,-6.0
+Iron condor,79,-10.0,-4.0,-6.0
+Iron condor,80,-10.0,-4.0,-6.0
+Iron condor,81,-10.0,-4.0,-6.0
+Iron condor,82,-10.0,-4.0,-6.0
+Iron condor,83,-10.0,-4.0,-6.0
+Iron condor,84,-10.0,-4.0,-6.0
+Iron condor,85,-10.0,-4.0,-6.0
+Iron condor,86,-9.0,-4.0,-5.0
+Iron condor,87,-8.0,-4.0,-4.0
+Iron condor,88,-7.0,-4.0,-3.0
+Iron condor,89,-6.0,-4.0,-2.0
+Iron condor,90,-5.0,-4.0,-1.0
+Iron condor,91,-4.0,-4.0,0.0
+Iron condor,92,-3.0,-4.0,1.0
+Iron condor,93,-2.0,-4.0,2.0
+Iron condor,94,-1.0,-4.0,3.0
+Iron condor,95,0,-4.0,4.0
+Iron condor,96,0,-4.0,4.0
+Iron condor,97,0,-4.0,4.0
+Iron condor,98,0,-4.0,4.0
+Iron condor,99,0,-4.0,4.0
+Iron condor,100,0,-4.0,4.0
+Iron condor,101,0,-4.0,4.0
+Iron condor,102,0,-4.0,4.0
+Iron condor,103,0,-4.0,4.0
+Iron condor,104,0,-4.0,4.0
+Iron condor,105,0,-4.0,4.0
+Iron condor,106,-1.0,-4.0,3.0
+Iron condor,107,-2.0,-4.0,2.0
+Iron condor,108,-3.0,-4.0,1.0
+Iron condor,109,-4.0,-4.0,0.0
+Iron condor,110,-5.0,-4.0,-1.0
+Iron condor,111,-6.0,-4.0,-2.0
+Iron condor,112,-7.0,-4.0,-3.0
+Iron condor,113,-8.0,-4.0,-4.0
+Iron condor,114,-9.0,-4.0,-5.0
+Iron condor,115,-10.0,-4.0,-6.0
+Iron condor,116,-10.0,-4.0,-6.0
+Iron condor,117,-10.0,-4.0,-6.0
+Iron condor,118,-10.0,-4.0,-6.0
+Iron condor,119,-10.0,-4.0,-6.0
+Iron condor,120,-10.0,-4.0,-6.0
+Iron condor,121,-10.0,-4.0,-6.0
+Iron condor,122,-10.0,-4.0,-6.0
+Iron condor,123,-10.0,-4.0,-6.0
+Iron condor,124,-10.0,-4.0,-6.0
+Iron condor,125,-10.0,-4.0,-6.0
+Iron condor,126,-10.0,-4.0,-6.0
+Iron condor,127,-10.0,-4.0,-6.0
+Iron condor,128,-10.0,-4.0,-6.0
+Iron condor,129,-10.0,-4.0,-6.0
+Iron condor,130,-10.0,-4.0,-6.0
+Iron condor,131,-10.0,-4.0,-6.0
+Iron condor,132,-10.0,-4.0,-6.0
+Iron condor,133,-10.0,-4.0,-6.0
+Iron condor,134,-10.0,-4.0,-6.0
+Iron condor,135,-10.0,-4.0,-6.0
+Iron condor,136,-10.0,-4.0,-6.0
+Iron condor,137,-10.0,-4.0,-6.0
+Iron condor,138,-10.0,-4.0,-6.0
+Iron condor,139,-10.0,-4.0,-6.0
+Iron condor,140,-10.0,-4.0,-6.0

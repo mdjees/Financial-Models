@@ -1,0 +1,96 @@
+{
+  "compatibilityLevel": 1550,
+  "model": {
+    "culture": "en-US",
+    "tables": [
+      {
+        "name": "Review",
+        "columns": [
+          {
+            "name": "Fund",
+            "dataType": "string",
+            "sourceColumn": "Fund",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Period return",
+            "dataType": "double",
+            "sourceColumn": "Period return",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Benchmark return",
+            "dataType": "double",
+            "sourceColumn": "Benchmark return",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Excess return",
+            "dataType": "double",
+            "sourceColumn": "Excess return",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Annual volatility",
+            "dataType": "double",
+            "sourceColumn": "Annual volatility",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Max drawdown",
+            "dataType": "double",
+            "sourceColumn": "Max drawdown",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Value INR",
+            "dataType": "double",
+            "sourceColumn": "Value INR",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Target",
+            "dataType": "double",
+            "sourceColumn": "Target",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Weight",
+            "dataType": "double",
+            "sourceColumn": "Weight",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Drift",
+            "dataType": "double",
+            "sourceColumn": "Drift",
+            "summarizeBy": "none"
+          }
+        ],
+        "measures": [
+          {
+            "name": "Holding value",
+            "expression": "SUM(Review[Value INR])",
+            "formatString": "#,0.00"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Review",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "#table(type table [#\"Fund\" = text, #\"Period return\" = number, #\"Benchmark return\" = number, #\"Excess return\" = number, #\"Annual volatility\" = number, #\"Max drawdown\" = number, #\"Value INR\" = number, #\"Target\" = number, #\"Weight\" = number, #\"Drift\" = number], {",
+                "{\"Equity\", 0.0914117000000001, 0.11350970000000005, -0.02209799999999995, 0.09166829738144332, -0.0481155261734898, 10914.117, 0.5, 0.5063521013862481, 0.006352101386248088},",
+                "{\"Balanced\", 0.06568625000000017, 0.07442419999999994, -0.008737949999999772, 0.03501142609787645, -0.011986110018914586, 6394.1175, 0.3, 0.29665018550154665, -0.0033498144984533407},",
+                "{\"Debt\", 0.061541999999999986, 0.061677800000000005, -0.00013580000000001924, 0.0026192300490761418, 0.0, 4246.168, 0.2, 0.19699771311220526, -0.0030022868877947473}",
+                "})"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

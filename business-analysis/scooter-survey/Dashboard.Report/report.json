@@ -1,0 +1,48 @@
+{
+  "config": "{}",
+  "layoutOptimization": 0,
+  "resourcePackages": [],
+  "sections": [
+    {
+      "name": "ReportSectionReview",
+      "displayName": "High intent percent",
+      "filters": "[]",
+      "ordinal": 0,
+      "visualContainers": [
+        {
+          "x": 10,
+          "y": 10,
+          "z": 1,
+          "width": 760,
+          "height": 350,
+          "config": "{\"name\": \"visual1\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 10, \"y\": 10, \"z\": 1, \"width\": 760, \"height\": 350, \"tabOrder\": 1}}], \"singleVisual\": {\"visualType\": \"clusteredBarChart\", \"projections\": {\"Category\": [{\"queryRef\": \"Review.Concern\"}], \"Y\": [{\"queryRef\": \"Review.High intent percent\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"r\", \"Entity\": \"Review\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"r\"}}, \"Property\": \"Concern\"}, \"Name\": \"Review.Concern\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"r\"}}, \"Property\": \"High intent percent\"}, \"Name\": \"Review.High intent percent\"}]}, \"drillFilterOtherVisuals\": true}}",
+          "filters": "[]"
+        },
+        {
+          "x": 780,
+          "y": 10,
+          "z": 2,
+          "width": 300,
+          "height": 350,
+          "config": "{\"name\": \"visual2\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 780, \"y\": 10, \"z\": 2, \"width\": 300, \"height\": 350, \"tabOrder\": 2}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"Review.Concern\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"r\", \"Entity\": \"Review\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"r\"}}, \"Property\": \"Concern\"}, \"Name\": \"Review.Concern\"}]}, \"drillFilterOtherVisuals\": true}}",
+          "filters": "[]"
+        },
+        {
+          "x": 10,
+          "y": 370,
+          "z": 3,
+          "width": 1080,
+          "height": 330,
+          "config": "{\"name\": \"visual3\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 10, \"y\": 370, \"z\": 3, \"width\": 1080, \"height\": 330, \"tabOrder\": 3}}], \"singleVisual\": {\"visualType\": \"tableEx\", \"projections\": {\"Values\": [{\"queryRef\": \"Review.Segment\"}, {\"queryRef\": \"Review.Concern\"}, {\"queryRef\": \"Review.Respondents\"}, {\"queryRef\": \"Review.Valid intent\"}, {\"queryRef\": \"Review.High intent\"}, {\"queryRef\": \"Review.Missing intent\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"r\", \"Entity\": \"Review\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"r\"}}, \"Property\": \"Segment\"}, \"Name\": \"Review.Segment\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"r\"}}, \"Property\": \"Concern\"}, \"Name\": \"Review.Concern\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"r\"}}, \"Property\": \"Respondents\"}, \"Name\": \"Review.Respondents\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"r\"}}, \"Property\": \"Valid intent\"}, \"Name\": \"Review.Valid intent\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"r\"}}, \"Property\": \"High intent\"}, \"Name\": \"Review.High intent\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"r\"}}, \"Property\": \"Missing intent\"}, \"Name\": \"Review.Missing intent\"}]}, \"drillFilterOtherVisuals\": true}}",
+          "filters": "[]"
+        }
+      ],
+      "config": "{}",
+      "displayOption": 1,
+      "width": 1100,
+      "height": 720
+    }
+  ],
+  "version": "5.50",
+  "filters": "[]"
+}

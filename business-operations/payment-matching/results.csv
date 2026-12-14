@@ -1,0 +1,6 @@
+invoice,billed,receipts,balance,status
+A01,1000,1000,0,Matched
+A02,1500,500,1000,Partial
+A03,800,820,-20,Overpayment
+A04,300,0,300,Unpaid
+X01,,200,-200,Unallocated

@@ -1,0 +1,6 @@
+symbol,day,price,prior,decision
+AAA,2025-04-30,140.0,102.0,Move over 20%
+BBB,2025-04-30,81.0,80.0,Duplicate quote
+CCC,2025-04-30,0.0,,Invalid price
+DDD,,,,Missing today
+EEE,,,,Missing today

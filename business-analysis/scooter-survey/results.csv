@@ -1,0 +1,13 @@
+Segment,Concern,Respondents,Valid intent,High intent,Missing intent
+Salaried,Charging access,7,7,2,0
+Salaried,Price,6,5,2,1
+Salaried,Range,6,6,3,0
+Salaried,Service,9,8,3,1
+Self-employed,Charging access,3,3,1,0
+Self-employed,Price,11,10,6,1
+Self-employed,Range,12,12,4,0
+Self-employed,Service,3,3,0,0
+Student,Charging access,8,8,2,0
+Student,Price,5,4,2,1
+Student,Range,6,6,1,0
+Student,Service,4,4,1,0

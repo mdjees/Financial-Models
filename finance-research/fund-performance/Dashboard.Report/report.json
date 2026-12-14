@@ -1,0 +1,48 @@
+{
+  "config": "{}",
+  "layoutOptimization": 0,
+  "resourcePackages": [],
+  "sections": [
+    {
+      "name": "ReportSectionReview",
+      "displayName": "Holding value",
+      "filters": "[]",
+      "ordinal": 0,
+      "visualContainers": [
+        {
+          "x": 10,
+          "y": 10,
+          "z": 1,
+          "width": 760,
+          "height": 350,
+          "config": "{\"name\": \"visual1\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 10, \"y\": 10, \"z\": 1, \"width\": 760, \"height\": 350, \"tabOrder\": 1}}], \"singleVisual\": {\"visualType\": \"clusteredBarChart\", \"projections\": {\"Category\": [{\"queryRef\": \"Review.Fund\"}], \"Y\": [{\"queryRef\": \"Review.Holding value\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"r\", \"Entity\": \"Review\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"r\"}}, \"Property\": \"Fund\"}, \"Name\": \"Review.Fund\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"r\"}}, \"Property\": \"Holding value\"}, \"Name\": \"Review.Holding value\"}]}, \"drillFilterOtherVisuals\": true}}",
+          "filters": "[]"
+        },
+        {
+          "x": 780,
+          "y": 10,
+          "z": 2,
+          "width": 300,
+          "height": 350,
+          "config": "{\"name\": \"visual2\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 780, \"y\": 10, \"z\": 2, \"width\": 300, \"height\": 350, \"tabOrder\": 2}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"Review.Fund\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"r\", \"Entity\": \"Review\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"r\"}}, \"Property\": \"Fund\"}, \"Name\": \"Review.Fund\"}]}, \"drillFilterOtherVisuals\": true}}",
+          "filters": "[]"
+        },
+        {
+          "x": 10,
+          "y": 370,
+          "z": 3,
+          "width": 1080,
+          "height": 330,
+          "config": "{\"name\": \"visual3\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 10, \"y\": 370, \"z\": 3, \"width\": 1080, \"height\": 330, \"tabOrder\": 3}}], \"singleVisual\": {\"visualType\": \"tableEx\", \"projections\": {\"Values\": [{\"queryRef\": \"Review.Fund\"}, {\"queryRef\": \"Review.Period return\"}, {\"queryRef\": \"Review.Benchmark return\"}, {\"queryRef\": \"Review.Excess return\"}, {\"queryRef\": \"Review.Annual volatility\"}, {\"queryRef\": \"Review.Max drawdown\"}, {\"queryRef\": \"Review.Value INR\"}, {\"queryRef\": \"Review.Target\"}, {\"queryRef\": \"Review.Weight\"}, {\"queryRef\": \"Review.Drift\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"r\", \"Entity\": \"Review\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"r\"}}, \"Property\": \"Fund\"}, \"Name\": \"Review.Fund\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"r\"}}, \"Property\": \"Period return\"}, \"Name\": \"Review.Period return\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"r\"}}, \"Property\": \"Benchmark return\"}, \"Name\": \"Review.Benchmark return\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"r\"}}, \"Property\": \"Excess return\"}, \"Name\": \"Review.Excess return\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"r\"}}, \"Property\": \"Annual volatility\"}, \"Name\": \"Review.Annual volatility\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"r\"}}, \"Property\": \"Max drawdown\"}, \"Name\": \"Review.Max drawdown\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"r\"}}, \"Property\": \"Value INR\"}, \"Name\": \"Review.Value INR\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"r\"}}, \"Property\": \"Target\"}, \"Name\": \"Review.Target\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"r\"}}, \"Property\": \"Weight\"}, \"Name\": \"Review.Weight\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"r\"}}, \"Property\": \"Drift\"}, \"Name\": \"Review.Drift\"}]}, \"drillFilterOtherVisuals\": true}}",
+          "filters": "[]"
+        }
+      ],
+      "config": "{}",
+      "displayOption": 1,
+      "width": 1100,
+      "height": 720
+    }
+  ],
+  "version": "5.50",
+  "filters": "[]"
+}

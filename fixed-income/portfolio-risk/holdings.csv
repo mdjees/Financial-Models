@@ -1,0 +1,4 @@
+Bond,Face,Coupon,Years,Yield,Units
+Govt A,100,0.06,3,0.065,200
+Corporate B,100,0.085,5,0.09,100
+Govt C,100,0.07,8,0.068,150

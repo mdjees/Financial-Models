@@ -1,0 +1,48 @@
+{
+  "config": "{}",
+  "layoutOptimization": 0,
+  "resourcePackages": [],
+  "sections": [
+    {
+      "name": "ReportSectionReview",
+      "displayName": "Open amount",
+      "filters": "[]",
+      "ordinal": 0,
+      "visualContainers": [
+        {
+          "x": 10,
+          "y": 10,
+          "z": 1,
+          "width": 760,
+          "height": 350,
+          "config": "{\"name\": \"visual1\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 10, \"y\": 10, \"z\": 1, \"width\": 760, \"height\": 350, \"tabOrder\": 1}}], \"singleVisual\": {\"visualType\": \"clusteredBarChart\", \"projections\": {\"Category\": [{\"queryRef\": \"Review.Bucket\"}], \"Y\": [{\"queryRef\": \"Review.Open amount\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"r\", \"Entity\": \"Review\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"r\"}}, \"Property\": \"Bucket\"}, \"Name\": \"Review.Bucket\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"r\"}}, \"Property\": \"Open amount\"}, \"Name\": \"Review.Open amount\"}]}, \"drillFilterOtherVisuals\": true}}",
+          "filters": "[]"
+        },
+        {
+          "x": 780,
+          "y": 10,
+          "z": 2,
+          "width": 300,
+          "height": 350,
+          "config": "{\"name\": \"visual2\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 780, \"y\": 10, \"z\": 2, \"width\": 300, \"height\": 350, \"tabOrder\": 2}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"Review.Bucket\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"r\", \"Entity\": \"Review\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"r\"}}, \"Property\": \"Bucket\"}, \"Name\": \"Review.Bucket\"}]}, \"drillFilterOtherVisuals\": true}}",
+          "filters": "[]"
+        },
+        {
+          "x": 10,
+          "y": 370,
+          "z": 3,
+          "width": 1080,
+          "height": 330,
+          "config": "{\"name\": \"visual3\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 10, \"y\": 370, \"z\": 3, \"width\": 1080, \"height\": 330, \"tabOrder\": 3}}], \"singleVisual\": {\"visualType\": \"tableEx\", \"projections\": {\"Values\": [{\"queryRef\": \"Review.Customer\"}, {\"queryRef\": \"Review.Invoice\"}, {\"queryRef\": \"Review.Due date\"}, {\"queryRef\": \"Review.Gross INR\"}, {\"queryRef\": \"Review.Applied INR\"}, {\"queryRef\": \"Review.Days overdue\"}, {\"queryRef\": \"Review.Open INR\"}, {\"queryRef\": \"Review.Bucket\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"r\", \"Entity\": \"Review\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"r\"}}, \"Property\": \"Customer\"}, \"Name\": \"Review.Customer\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"r\"}}, \"Property\": \"Invoice\"}, \"Name\": \"Review.Invoice\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"r\"}}, \"Property\": \"Due date\"}, \"Name\": \"Review.Due date\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"r\"}}, \"Property\": \"Gross INR\"}, \"Name\": \"Review.Gross INR\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"r\"}}, \"Property\": \"Applied INR\"}, \"Name\": \"Review.Applied INR\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"r\"}}, \"Property\": \"Days overdue\"}, \"Name\": \"Review.Days overdue\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"r\"}}, \"Property\": \"Open INR\"}, \"Name\": \"Review.Open INR\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"r\"}}, \"Property\": \"Bucket\"}, \"Name\": \"Review.Bucket\"}]}, \"drillFilterOtherVisuals\": true}}",
+          "filters": "[]"
+        }
+      ],
+      "config": "{}",
+      "displayOption": 1,
+      "width": 1100,
+      "height": 720
+    }
+  ],
+  "version": "5.50",
+  "filters": "[]"
+}
