@@ -1,6 +1,6 @@
 # Finance & business analytics
 
-**17 projects · 1 earnings note · 10 areas**
+**32 projects · 2 equity notes**\n\n[Browse 15 new studies](Research-index.md) · [Asian Paints equity report](research/asian-paints/Asian-Paints.pdf)\n\n**Original collection · 10 areas**
 
 Start with the [Backblaze operating plan](fp-and-a/backblaze/) to trace a budget variance, the [retail close](business-operations/retail-close/) to investigate a posting discrepancy, or the [bond portfolio](fixed-income/portfolio-risk/) to compare capital allocation with interest rate exposure.
 
@@ -21,7 +21,7 @@ Start with the [Backblaze operating plan](fp-and-a/backblaze/) to trace a budget
 
 Download the repository and keep each project folder intact. Open the project README first. Python workflows use the standard library. Run scripts inside their own directories on a working copy because they regenerate output files. For Power BI, keep the report and semantic model beside the PBIP file.
 
-Backblaze and the India EV study use published figures. Other new models use illustrative inputs. The retail demo generates fictional records locally. Related projects in other repositories document their own sources.
+Backblaze and the India EV study use published figures. The research index identifies historical and simulated datasets. The retail demo generates fictional records locally. Related projects in other repositories document their own sources.
 
 ## Valuation review
 

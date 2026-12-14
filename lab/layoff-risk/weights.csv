@@ -1,0 +1,6 @@
+term,coefficient,train_mean,train_sd
+intercept,-1.86026,0,1
+sales_per_employee_growth,-0.39034,0.0262,0.11231
+margin_change,-0.46069,0.00952,0.04987
+payroll_to_sales,0.382,0.36388,0.10982
+cash_runway_months,-0.31444,14.46657,5.76873

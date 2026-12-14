@@ -1,0 +1,6 @@
+term,coefficient,train_mean,train_sd
+intercept,-2.54103,0,1
+interest_coverage,-0.70467,3.53759,1.70135
+net_debt_to_assets,0.30911,0.41865,0.16387
+cash_flow_to_assets,-0.20262,0.06772,0.07851
+current_ratio,-0.44204,1.45648,0.4177

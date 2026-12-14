@@ -1,0 +1,13 @@
+quarter,sample,actual_eps,consensus,seasonal,surprise_eps,surprise_pct,vs_guidance,consensus_abs_error,seasonal_abs_error
+2023Q1,development,0.65,0.63,0.52,0.02,3.17,within,0.02,0.13
+2023Q2,development,0.68,0.72,0.71,-0.04,-5.56,within,0.04,0.03
+2023Q3,development,-0.09,-0.12,0.24,0.03,25.0,above,0.03,0.33
+2023Q4,development,1.08,1.1,1.33,-0.02,-1.82,within,0.02,0.25
+2024Q1,development,0.71,0.69,0.65,0.02,2.9,within,0.02,0.06
+2024Q2,development,0.77,0.78,0.68,-0.01,-1.28,within,0.01,0.09
+2024Q3,development,-0.04,0.0,-0.09,-0.04,,within,0.04,0.05
+2024Q4,development,1.11,1.15,1.08,-0.04,-3.48,within,0.04,0.03
+2025Q1,test,0.74,0.71,0.71,0.03,4.23,within,0.03,0.03
+2025Q2,test,0.68,0.76,0.77,-0.08,-10.53,below,0.08,0.09
+2025Q3,test,-0.03,-0.08,-0.04,0.05,62.5,within,0.05,0.01
+2025Q4,test,1.26,1.18,1.11,0.08,6.78,above,0.08,0.15

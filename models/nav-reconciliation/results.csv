@@ -1,0 +1,8 @@
+Book,Fund ledger,Administrator,Agreed adj.,Adjusted ledger,Residual,Absolute break,Decision
+Long equity,950000,950000,0,950000,0,0,Clear
+Short equity,-125000,-126000,-1000,-126000,0,0,Clear
+Cash,180000,180250,0,180000,-250,250,Review
+Dividend,1250,1000,0,1250,250,250,Review
+Broker fees,-550,-550,0,-550,0,0,Clear
+Mgmt fee,-700,-700,0,-700,0,0,Clear
+Other accrual,-100,-100,0,-100,0,0,Clear
