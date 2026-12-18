@@ -1,0 +1,19 @@
+issuer,subscription_x,reported_pct,price_check_pct,half
+Niva Bupa Health,1.5,0,0.0,lower
+NTPC Green,1.9,13,12.963,lower
+Hyundai Motor I,2.0,-7,-7.143,lower
+ACME Solar Hold.,2.1,-12,-12.111,lower
+Sagility India,2.2,-2,-3.333,lower
+Afcons Infrastr.,2.8,2,2.592,lower
+Ola Electric,3.0,20,19.737,lower
+Swiggy,3.6,17,16.923,lower
+Bharat Hig.InvIT,3.8,3,3.0,lower
+Go Digit General,9.6,12,12.5,upper
+Brainbees Solut.,12.3,46,45.806,upper
+Bharti Hexacom,16.9,43,42.807,upper
+Aadhar Hsg. Fin.,19.1,5,4.762,upper
+Bajaj Housing,50.0,136,135.714,upper
+Premier Energies,53.1,87,86.667,upper
+Waaree Energies,56.4,55,55.489,upper
+Akums Drugs,63.7,17,17.231,upper
+Emcure Pharma,68.5,35,34.821,upper

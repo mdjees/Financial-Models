@@ -1,0 +1,7 @@
+sample,n,median_demand_x,median_gain_pct,spearman_rho
+All complete,18,6.7,15.0,0.731
+Lower half,9,2.2,2,0.4833
+Upper half,9,50.0,43,0.1667
+Exclude highest gain,17,3.8,13,0.7186
+Exclude InvIT,17,9.6,17,0.7235
+Use price estimates,18,6.7,14.943,0.7399

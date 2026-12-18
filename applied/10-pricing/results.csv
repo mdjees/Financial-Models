@@ -1,0 +1,4 @@
+model,intercept,price_elasticity,income_elasticity,temp_slope,training_price_elasticity,holdout_mae_pints,full_sample_r2_log,volume_pct_for_2pct_price_rise,revenue_pct_for_2pct_price_rise
+price only,-2.804611,-1.368537,,,0.688238,0.08548,0.05454,-2.67367,-0.727143
+income and weather,-5.226746,,0.836347,0.009746,,0.055615,0.72939,,
+all three,-5.85686,-0.626226,0.798214,0.009567,0.807553,0.075047,0.740459,-1.232435,0.742917

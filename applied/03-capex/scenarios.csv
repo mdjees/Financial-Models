@@ -1,0 +1,4 @@
+case,year_one_expense_pct_of_capex,expense_growth,output_multiplier
+Gross ceiling,0,0,1
+Illustrative,0.01,0.03,1
+Stress,0.015,0.04,0.90

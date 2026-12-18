@@ -1,0 +1,41 @@
+﻿Case,Reference,URL
+01-dupont,Hindustan Unilever,https://www.screener.in/company/HINDUNILVR/consolidated/
+01-dupont,Britannia,https://www.screener.in/company/BRITANNIA/consolidated/
+01-dupont,Dabur,https://www.screener.in/company/DABUR/consolidated/
+01-dupont,ITC,https://www.screener.in/company/ITC/consolidated/
+01-dupont,"Britannia's FY26 consolidated results, page 19",https://nsearchives.nseindia.com/corporate/BRITANNIA1_07052026204613_Outcome.pdf#page=19
+01-dupont,"consolidated notes, page 312",https://itcportal.com/content/dam/itc-corporate/pdfs/report-and-accounts/ITC-Report-and-Accounts-2025.pdf#page=312
+02-working-capital,DMart,https://www.screener.in/company/DMART/
+02-working-capital,Trent,https://www.screener.in/company/TRENT/
+02-working-capital,V-Mart,https://www.screener.in/company/VMART/
+02-working-capital,Avenue Supermarts' 2 May 2026 results,https://api.dmartindia.com/corporate/content/file/v1/2/R2aWBiIpiuD39xgfm4wrqQKc1777723315/Press%20release%20dated%202nd%20May%2C%202026.pdf#page=2
+03-capex,"Ministry of Power commissioning release, 23 February 2024",https://www.pib.gov.in/PressReleasePage.aspx?PRID=2008360&lang=2&reg=3
+03-capex,SJVN's plant page,https://sjvn.nic.in/en/gujrai-spp-50-mw
+04-funnel,Retailrocket on Kaggle,https://www.kaggle.com/datasets/retailrocket/ecommerce-dataset
+04-funnel,Case Recommender documentation,https://github.com/caserec/Datasets-for-Recommender-Systems/blob/master/Processed%20Datasets/RetailrocketEcommerce/README.md
+04-funnel,RUCAIBox summary,https://github.com/RUCAIBox/RecSysDatasets/blob/master/dataset_info/Retailrocket/README.md
+05-industry,"Eternal, Q4 FY25 shareholder letter",https://b.zmtcdn.com/investor-relations/5a5c715ad35c69eba81d873ff63d3ab4_1746096532.pdf
+05-industry,"Swiggy, Q4 FY25 shareholder letter",https://www.swiggy.com/corporate/wp-content/uploads/2025/05/Q4-FY2025-Shareholder-letter.pdf
+06-inventory,"Drive With Saran, Swift monthly dispatch table",https://drivewithsaran.com/model/maruti-suzuki-swift
+06-inventory,"CarBikeGPT, Swift monthly history",https://www.carbikegpt.com/cars/maruti-suzuki/swift/monthly-sales
+06-inventory,"V3Cars, April 2024",https://www.v3cars.com/news/april-2024-cars-sales-analysis-hatchback-yoy-mom-change-6-month-trend
+07-churn,"Q4 2024 Investor Factbook, page 20",https://investor.t-mobile.com/static-files/f258b3a4-39a2-468a-85ee-82377204abc9#page=20
+07-churn,"Q4 2025 Investor Factbook, pages 5 and 20",https://investor.t-mobile.com/static-files/1406144f-0b24-4516-a6e4-c485390a0355#page=20
+07-churn,"2025 Form 10-K, Churn",https://investor.t-mobile.com/static-files/2aea9b10-c0a2-40ac-b24a-0f9162e8aace#page=43
+08-ipo,"Motilal Oswal, India Strategy, December 2024, Exhibit 34",https://images.assettype.com/bloombergquint/2024-12-20/jnzlbxk4/Motilal_Oswal_India_Strategy__Fundraising.pdf#page=20
+08-ipo,Business Standard's coverage,https://www.business-standard.com/markets/news/bajaj-housing-shares-hit-10-upper-circuit-a-day-after-bumper-listing-124091700165_1.html
+09-earnings,TCS,https://www.screener.in/company/TCS/consolidated/
+09-earnings,Infosys,https://www.screener.in/company/INFY/consolidated/
+09-earnings,HCL Technologies,https://www.screener.in/company/HCLTECH/consolidated/
+09-earnings,Wipro,https://www.screener.in/company/WIPRO/consolidated/
+09-earnings,Tech Mahindra,https://www.screener.in/company/TECHM/consolidated/
+09-earnings,Infosys's FY25 consolidated financial statements,https://www.infosys.com/investors/reports-filings/annual-report/annual/documents/2024-25/consolidated.pdf#page=20
+10-pricing,University of Bologna's ice cream table,https://www.dm.unibo.it/~simoncin/IceCream.html
+10-pricing,Ecdat documentation,https://teachingdatascience.github.io/Rdatasets/doc/Ecdat/Icecream.html
+10-pricing,PreferredAI's reduced table,https://github.com/PreferredAI/csvpl/blob/master/data/icecream.csv
+11-commodities,Ministry of Petroleum and Natural Gas response to Lok Sabha question 43,https://sansad.in/getFile/loksabhaquestions/annex/187/AU43_KocyKN.pdf?source=pqals#page=2
+11-commodities,Asian Paints,https://www.screener.in/company/ASIANPAINT/consolidated/#profit-loss
+11-commodities,Berger Paints India,https://www.screener.in/company/BERGEPAINT/consolidated/#profit-loss
+11-commodities,Kansai Nerolac,https://www.screener.in/company/KANSAINER/consolidated/#profit-loss
+12-sectors,"Reserve Bank of India, Table 40, July 2026",https://www.rbi.org.in/ScriptS/PublicationsView.aspx?id=23865
+12-sectors,"RupeeCase, sectoral index calendar returns",https://www.rupeecase.com/guides/sectoral-thematic-investing

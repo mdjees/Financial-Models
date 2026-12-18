@@ -1,0 +1,13 @@
+company,test,n,pearson_r,slope_pp_per_10pct_oil
+group,same_year,10,-0.772,-0.5801
+group,omit_FY2022,9,-0.4903,-0.3631
+group,prior_oil,9,0.3845,0.2711
+asian,same_year,10,-0.682,-0.5819
+asian,omit_FY2022,9,-0.3016,-0.2583
+asian,prior_oil,9,0.458,0.3739
+berger,same_year,10,-0.8483,-0.407
+berger,omit_FY2022,9,-0.7827,-0.4643
+berger,prior_oil,9,0.0693,0.0273
+kansai,same_year,10,-0.8673,-0.7927
+kansai,omit_FY2022,9,-0.6919,-0.5938
+kansai,prior_oil,9,0.1947,0.1697

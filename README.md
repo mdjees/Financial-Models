@@ -2,9 +2,11 @@
 
 [Interactive portfolio](https://jeeshan-finance.regalbiscuit32.chatgpt.site) · [Research index](https://github.com/mdjees/Financial-Models/blob/main/Research-index.md)
 
-**32 projects · 2 equity notes**
+**44 projects · 2 equity notes**
 
-[Browse 15 new studies](Research-index.md) · [Asian Paints equity report](research/asian-paints/Asian-Paints.pdf)
+[12 applied studies with source data and rebuild guides](applied/) · [Excel practice workbook](applied/Practice.xlsx)
+
+[Browse 15 earlier studies](Research-index.md) · [Asian Paints equity report](research/asian-paints/Asian-Paints.pdf)
 
 **Original collection · 10 areas**
 
