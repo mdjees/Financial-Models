@@ -1,6 +1,6 @@
 # Finance & business analytics
 
-[Interactive portfolio](https://jeeshan-finance.regalbiscuit32.chatgpt.site) · [Research index](https://github.com/mdjees/Financial-Models/blob/main/Research-index.md)
+[Interactive portfolio](https://mdjees.github.io/) · [Research index](https://github.com/mdjees/Financial-Models/blob/main/Research-index.md)
 
 **44 projects · 2 equity notes**
 
